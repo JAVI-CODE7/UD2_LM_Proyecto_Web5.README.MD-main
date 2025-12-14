@@ -1,0 +1,85 @@
+
+body {
+  background-color: #ffd856;
+  color: #333;
+  line-height: 1.6;
+}
+header {
+  background-color: #c60b1e; /* Rojo España */
+  color: rgb(255, 238, 0);
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+header p {
+  margin-bottom: 10px;
+}
+nav a {
+  color: #ffd700;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+main {
+  max-width: 900px;
+  margin: 30px auto;
+  background-color: rgb(255, 177, 177);
+  padding: 25px;
+  border-radius: 8px;
+}
+h2 {
+  color: #c60b1e;
+  margin-bottom: 10px;
+  border-bottom: 2px solid #c60b1e;
+  padding-bottom: 5px;
+  background-color: gold;
+}
+p {
+  margin-bottom: 15px;
+  background-color: #fff1a0;
+  border: solid 3px gold;
+  color: black;
+}
+form p {
+  margin-bottom: 15px;
+}
+
+label {
+  font-weight: bold;
+}
+input {
+  background-color: #ff5f6f;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 4px;
+}
+textarea{
+  background-color: #ff717f;
+  color: white;
+}
+
+input:hover {
+  background-color: #a50918;
+}
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+
+footer b {
+  color: #ff6868;
+}
